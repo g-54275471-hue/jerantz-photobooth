@@ -1,0 +1,1 @@
+const FRAME_RECTS={"ungu-potret": [65, 227, 953, 1041], "ungu-landskap": [88, 185, 1494, 669], "biru-potret": [54, 269, 977, 966], "biru-landskap": [57, 175, 1554, 658], "turquoise-potret": [52, 242, 976, 968], "turquoise-landskap": [63, 178, 1543, 647]}
